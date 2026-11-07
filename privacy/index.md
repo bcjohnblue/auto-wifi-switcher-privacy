@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Auto Wi-Fi Switcher 隱私政策 / Privacy Policy
 
-最後更新 / Last updated: 2026-10-29
+最後更新 / Last updated: 2026-11-07
 
 ## 繁體中文
 
@@ -15,7 +15,7 @@ Auto Wi-Fi Switcher（以下稱「本 App」）由個人開發者 bcjohn 開發�
 | 資料 | 用途 | 儲存位置 |
 |---|---|---|
 | 附近 Wi-Fi 的掃描結果（名稱、基地台位址、訊號強度） | 判斷是否有訊號更強的 Wi-Fi 可切換 | 僅在記憶體中處理，不保存 |
-| 定位權限（含背景） | Android 規定讀取 Wi-Fi 掃描結果必須持有定位權限；背景定位讓監測在重開機後自動恢復。本 App **不會取得、計算或儲存您的地理位置** | 不適用 |
+| 定位權限（含背景） | Android 規定讀取 Wi-Fi 掃描結果必須持有定位權限；背景定位（「一律允許」）讓排程能在 App 關閉或未在使用中時自動開始監測，並在重開機或監測被系統停止後自動恢復；您可只允許「使用 App 時」，屆時這些情況需要點一下通知才會開始監測。本 App **不會取得、計算或儲存您的地理位置** | 不適用 |
 | 您在 App 中輸入的 Wi-Fi 密碼（僅自動模式） | 交給 Android 系統以自動連線 | 以 Android Keystore 的硬體金鑰 AES-GCM 加密後存於裝置本機，排除於雲端備份，絕不傳送 |
 | 切換紀錄（時間、來源與目標 Wi-Fi、訊號） | 顯示最近一次切換與切換紀錄 | 裝置本機資料庫，30 天後自動刪除 |
 | 購買狀態 | 判斷 Pro 權益 | 由 Google Play 提供，本 App 僅快取「是否為 Pro」 |
@@ -33,7 +33,7 @@ Auto Wi-Fi Switcher（以下稱「本 App」）由個人開發者 bcjohn 開發�
 
 - **Google Play 結算服務**：處理 Pro 的購買，並在換機或重新安裝後自動恢復，受 Google 隱私政策規範。
 - **Google 表單**（僅在您送出問題回報時）：接收回報內容，受 Google 隱私政策規範。
-- **Google AdMob**（僅免費版）：顯示橫幅廣告，可能收集廣告 ID 與裝置資訊以投放廣告。在法規要求的地區，本 App 會先透過 Google 的 User Messaging Platform 徵詢您的同意，您可於「進階設定 → 隱私選項」隨時變更。購買 Pro 後不再載入任何廣告 SDK 請求。
+- **Google AdMob**（僅免費版）：顯示橫幅廣告，可能收集廣告 ID 與裝置資訊，並依 IP 位址推估大概地區（例如城市），以投放廣告。這與本 App 的定位權限無關：本 App 不使用 GPS，也不會將 Wi-Fi 掃描結果或位置資料提供給 Google AdMob。在法規要求的地區，本 App 會先透過 Google 的 User Messaging Platform 徵詢您的同意，您可於「進階設定 → 隱私選項」隨時變更。購買 Pro 後不再載入任何廣告 SDK 請求。
 
 ### 資料刪除
 
@@ -57,7 +57,7 @@ Auto Wi-Fi Switcher ("the app") is developed by an individual developer, bcjohn.
 | Data | Purpose | Where it is kept |
 |---|---|---|
 | Nearby Wi-Fi scan results (name, access point address, signal strength) | Decide whether a stronger Wi-Fi is available | Processed in memory only, not stored |
-| Location permission (including background) | Android requires location permission to read Wi-Fi scan results; background location lets monitoring resume after a reboot. The app **never obtains, computes or stores your geographic position** | N/A |
+| Location permission (including background) | Android requires location permission to read Wi-Fi scan results; background location (“Allow all the time”) lets schedules start monitoring while the app is closed or not in use, and lets monitoring resume after a reboot or after the system stops it; you can allow location only while using the app, in which case you tap a notification to start monitoring in those cases. The app **never obtains, computes or stores your geographic position** | N/A |
 | Wi-Fi passwords you enter in the app (automatic mode only) | Handed to Android so it can connect automatically | Encrypted on device with an AES-GCM key held in the Android Keystore, excluded from cloud backup, never transmitted |
 | Switch log (time, source and target Wi-Fi, signal) | Show the latest switch and the switch log | Local database on device, deleted automatically after 30 days |
 | Purchase state | Determine Pro entitlement | Provided by Google Play; the app only caches "is Pro" |
@@ -75,7 +75,7 @@ Diagnostics **never include** access point addresses, Wi-Fi passwords, your loca
 
 - **Google Play Billing** handles Pro purchases and restores them automatically after a phone change or reinstall, under Google's privacy policy.
 - **Google Forms** (only when you send a problem report) receives the report, under Google's privacy policy.
-- **Google AdMob** (free version only) shows a banner ad and may collect the advertising ID and device information to serve ads. Where the law requires it, the app asks for your consent first through Google's User Messaging Platform; you can change your choice any time under Advanced settings → Privacy options. Once you buy Pro, no ad SDK requests are made.
+- **Google AdMob** (free version only) shows a banner ad and may collect the advertising ID and device information, and estimate your approximate area (such as your city) from your IP address, to serve ads. This is unrelated to the app’s location permission: the app doesn’t use GPS and never gives Wi-Fi scan results or location data to Google AdMob. Where the law requires it, the app asks for your consent first through Google's User Messaging Platform; you can change your choice any time under Advanced settings → Privacy options. Once you buy Pro, no ad SDK requests are made.
 
 ### Deleting your data
 
