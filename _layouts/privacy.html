@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="{{ page.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} · Auto Wi-Fi Switcher</title>
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="alternate" hreflang="en" href="{{ '/privacy/' | absolute_url }}">
+<link rel="alternate" hreflang="zh-Hant" href="{{ '/privacy/zh-tw/' | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ '/privacy/' | absolute_url }}">
+<style>
+  :root {
+    --bg: #FFFFFF;
+    --text: #1F2937;
+    --heading: #111827;
+    --muted: #6B7280;
+    --border: #E5E7EB;
+    --pill: #F1F3F6;
+    --pill-active: #FFFFFF;
+    --pill-text: #4B5563;
+    --accent: #1F5FD1;
+    --accent-hover: #164AA6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0F1115;
+      --text: #D1D5DB;
+      --heading: #F3F4F6;
+      --muted: #9CA3AF;
+      --border: #2A2F38;
+      --pill: #20242B;
+      --pill-active: #343A44;
+      --pill-text: #C4C9D2;
+      --accent: #8AB4FF;
+      --accent-hover: #B3CDFF;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+  }
+  a { color: var(--accent); }
+  a:hover { color: var(--accent-hover); }
+  .site-header { border-bottom: 1px solid var(--border); }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  .site-header .wrap {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 16px; flex-wrap: wrap; padding-top: 14px; padding-bottom: 14px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; color: var(--heading); font-weight: 700; text-decoration: none; }
+  .brand:hover { color: var(--heading); }
+  .brand-icon {
+    width: 36px; height: 36px; border-radius: 10px; background: #1F5FD1;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .lang { display: flex; gap: 4px; padding: 4px; border-radius: 999px; background: var(--pill); }
+  .lang a, .lang span {
+    display: inline-flex; align-items: center; min-height: 36px; padding: 0 16px;
+    border-radius: 999px; font-size: 14px; text-decoration: none;
+  }
+  .lang a { color: var(--pill-text); font-weight: 500; }
+  .lang a:hover { color: var(--heading); }
+  .lang span { background: var(--pill-active); color: var(--heading); font-weight: 600; box-shadow: 0 1px 2px rgba(17, 24, 39, 0.12); }
+  main.wrap { padding-top: 48px; padding-bottom: 80px; }
+  h1 { margin: 0 0 8px; font-size: 30px; line-height: 1.3; color: var(--heading); }
+  h2 { margin: 40px 0 12px; font-size: 20px; color: var(--heading); }
+  .updated { margin: 0 0 32px; font-size: 14px; color: var(--muted); }
+  p { margin: 0 0 16px; }
+  ul, ol { margin: 0 0 16px; padding-left: 22px; }
+  li { margin-bottom: 10px; }
+  strong { color: var(--heading); }
+  @media (max-width: 480px) { h1 { font-size: 26px; } }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <span class="brand-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.8a15 15 0 0 1 20 0"/><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16.1a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></svg>
+      </span>
+      Auto Wi-Fi Switcher
+    </a>
+    <nav class="lang" aria-label="Language">
+      {% if page.lang == "en" %}<span aria-current="page">English</span>{% else %}<a href="{{ '/privacy/' | relative_url }}" hreflang="en" lang="en">English</a>{% endif %}
+      {% if page.lang == "zh-Hant" %}<span aria-current="page">中文</span>{% else %}<a href="{{ '/privacy/zh-tw/' | relative_url }}" hreflang="zh-Hant" lang="zh-Hant">中文</a>{% endif %}
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+{{ content }}
+</main>
+</body>
+</html>
