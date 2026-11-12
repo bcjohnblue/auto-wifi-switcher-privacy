@@ -6,7 +6,7 @@ title: Privacy Policy
 
 # Auto Wi-Fi Switcher Privacy Policy
 
-Last updated: 2026-11-11
+Last updated: 2026-11-12
 {: .updated}
 
 Auto Wi-Fi Switcher ("the app") is developed by an individual developer, bcjohn. The app runs entirely on your device. **There is no backend server.** Nothing is uploaded unless you choose to send a problem report (see below).
@@ -16,7 +16,7 @@ Auto Wi-Fi Switcher ("the app") is developed by an individual developer, bcjohn.
 - **Nearby Wi-Fi scan results (name, access point address, signal strength)**: used to decide whether a stronger Wi-Fi is available. Processed in memory only, not stored.
 - **Location permission (including background)**: Android requires precise location permission to read Wi-Fi scan results, and with approximate location only the app can’t see nearby Wi-Fi; background location (“Allow all the time”) lets schedules start monitoring while the app is closed or not in use, and lets monitoring resume after a reboot or after the system stops it; you can allow location only while using the app, in which case you tap a notification to start monitoring in those cases. The app **never obtains, computes or stores your geographic position**.
 - **Wi-Fi passwords you enter in the app (automatic mode only)**: handed to Android so it can connect automatically. Encrypted on device with an AES-GCM key held in the Android Keystore, excluded from cloud backup, never transmitted.
-- **Switch log (time, source and target Wi-Fi, signal)**: used to show the latest switch and the switch log. Kept in a local database on device and deleted automatically after 30 days.
+- **Switch log (time, source and target Wi-Fi, signal)**: used to show the latest switch and the switch log. Kept in a local database on device and deleted automatically after 7 days.
 - **Purchase state**: used to determine Pro entitlement. Provided by Google Play; the app only caches "is Pro".
 
 ## Problem reports (only when you tap Send)
