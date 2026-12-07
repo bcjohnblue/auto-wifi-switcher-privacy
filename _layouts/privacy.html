@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ page.title }} · Auto Wi-Fi Switcher</title>
+<title>{% if page.home %}Auto Wi-Fi Switcher{% else %}{{ page.title }} · Auto Wi-Fi Switcher{% endif %}</title>
 <link rel="canonical" href="{{ page.url | absolute_url }}">
-<link rel="alternate" hreflang="en" href="{{ '/privacy/' | absolute_url }}">
+{% unless page.home %}<link rel="alternate" hreflang="en" href="{{ '/privacy/' | absolute_url }}">
 <link rel="alternate" hreflang="zh-Hant" href="{{ '/privacy/zh-tw/' | absolute_url }}">
-<link rel="alternate" hreflang="x-default" href="{{ '/privacy/' | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ '/privacy/' | absolute_url }}">{% endunless %}
 <style>
   :root {
     --bg: #FFFFFF;
@@ -86,10 +86,10 @@
       </span>
       Auto Wi-Fi Switcher
     </a>
-    <nav class="lang" aria-label="Language">
+    {% unless page.home %}<nav class="lang" aria-label="Language">
       {% if page.lang == "en" %}<span aria-current="page">English</span>{% else %}<a href="{{ '/privacy/' | relative_url }}" hreflang="en" lang="en">English</a>{% endif %}
       {% if page.lang == "zh-Hant" %}<span aria-current="page">中文</span>{% else %}<a href="{{ '/privacy/zh-tw/' | relative_url }}" hreflang="zh-Hant" lang="zh-Hant">中文</a>{% endif %}
-    </nav>
+    </nav>{% endunless %}
   </div>
 </header>
 <main class="wrap">
